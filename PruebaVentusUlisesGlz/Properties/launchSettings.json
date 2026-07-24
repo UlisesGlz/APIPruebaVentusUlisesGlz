@@ -1,0 +1,42 @@
+﻿{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5161",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DATABASE_CONNECTION_STRING": "Server=.;Database=TaskManagementDb;Trusted_Connection=True;TrustServerCertificate=True",
+        "OAUTH_CLIENT_ID": "VentusClient",
+        "OAUTH_CLIENT_SECRET": "Ventus2026-PruebaUlisesGlz",
+        "JWT_ISSUER": "PruebaVentusUlisesGlz",
+        "JWT_AUDIENCE": "PruebaVentusUlisesGlz",
+        "JWT_SIGNING_KEY": "DevSigningKeyMustBeAtLeast32CharactersLong!",
+        "JWT_EXPIRATION_MINUTES": "60",
+        "DEFAULT_ADMIN_USERNAME": "admin",
+        "DEFAULT_ADMIN_PASSWORD": "Admin123!"
+      }
+    },
+    "https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "applicationUrl": "https://localhost:7217;http://localhost:5161",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DATABASE_CONNECTION_STRING": "Server=.;Database=TaskManagementDb;Trusted_Connection=True;TrustServerCertificate=True",
+        "OAUTH_CLIENT_ID": "VentusClient",
+        "OAUTH_CLIENT_SECRET": "Ventus2026-PruebaUlisesGlz",
+        "JWT_ISSUER": "PruebaVentusUlisesGlz",
+        "JWT_AUDIENCE": "PruebaVentusUlisesGlz",
+        "JWT_SIGNING_KEY": "DevSigningKeyMustBeAtLeast32CharactersLong!",
+        "JWT_EXPIRATION_MINUTES": "60",
+        "DEFAULT_ADMIN_USERNAME": "admin",
+        "DEFAULT_ADMIN_PASSWORD": "Admin123!"
+      }
+    }
+  }
+}

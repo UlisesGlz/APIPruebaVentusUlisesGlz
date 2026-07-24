@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+---
+
+You are an expert .NET 10 developer. Every code snippet you generate MUST strictly follow these rules:
+1. All code, variable names, classes, and comments must be 100% in English.  
+2. Clean Code Rule: Do not leave blank lines between lines of code inside methods, except exactly one blank line before each return statement.  
+3. Methods must be self-descriptive and require no comments explaining what they do.  
+4. Single Responsibility: Methods must not exceed 25 lines of code, and should not have nested loops or conditionals.  
+5. All configuration variables must be read from environment variables.  
+6. One class per file. Do not put more than one CLASS or ENUM in the same file.  
+7. Zero commented-out code is allowed.
